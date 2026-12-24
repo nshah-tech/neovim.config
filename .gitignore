@@ -1,2 +1,5 @@
 plugin/packer_compiled.lua
 
+# Keep personal spell dictionaries and their compiled copies local.
+/spell/*.add
+/spell/*.add.spl
